@@ -62,7 +62,6 @@ public class Lab4TestSuite {
 
         System.out.println("==================================================================");
         System.out.println("   BO KIEM THU TOAN BAI - LAB 4 / LAB 13 (DIFFIE-HELLMAN & SOCKET)");
-        System.out.println("   Sinh vien: Dang Duong Nguyen | MSSV: 1150080150 | Lop: CNPM2");
         System.out.println("==================================================================");
 
         System.out.println("\n--- 1. Lop tien ich CryptoUtil (HEX, Base64, DH, DES, AES-GCM) ---");
