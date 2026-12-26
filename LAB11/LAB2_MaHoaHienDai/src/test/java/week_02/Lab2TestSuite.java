@@ -45,7 +45,7 @@ public final class Lab2TestSuite {
 
         System.out.println("==================================================================");
         System.out.println("   BO KIEM THU TOAN BAI - LAB 2 / LAB 11 (MA HOA DOI XUNG)");
-        System.out.println("   Sinh vien: Dang Duong Nguyen | MSSV: 1150080150 | Lop: CNPM2");
+        System.out.println("   Sinh vien: Le Thu Khuong | MSSV: 1150080142 | Lop: CNPM2");
         System.out.println("==================================================================");
 
         testCipherUtil();
