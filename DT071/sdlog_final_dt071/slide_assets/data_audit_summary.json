@@ -88,17 +88,17 @@
     "secret_fn_examples": [
       {
         "log_idx": 55,
-        "token": "client_secret=cs_6e0fda303e8f2c0fb234",
+        "token": "client_secret=cs_***",
         "gt": "B-SECRET",
         "pred": "O",
-        "message": "OAuth exchange succeeded principal duong_prod client_secret=cs_6e0fda303e8f2c0fb234 refresh_token eyJWnOqA5tZxMN1Rs.E3VG8Q0ibsMYfreM.9BxLXOwxMSKb callback https://vault.prod.corp/v2/kv/data/4070 grant_type=authorization_code"
+        "message": "OAuth exchange succeeded principal duong_prod client_secret=cs_*** refresh_token eyJ*** callback https://vault.prod.corp/v2/kv/data/4070 grant_type=authorization_code"
       },
       {
         "log_idx": 300,
-        "token": "client_secret=cs_8c9deba5da6f3e7e712c",
+        "token": "client_secret=cs_***",
         "gt": "B-SECRET",
         "pred": "O",
-        "message": "OAuth exchange succeeded principal khang_sec client_secret=cs_8c9deba5da6f3e7e712c refresh_token eyJbdzHCFyLHApOuL.2tlfBovUW4KB4uAD.sCoGfLAz4ecT callback https://webhooks.cloudapp.io/hooks/bb77cca9 grant_type=authorization_code"
+        "message": "OAuth exchange succeeded principal khang_sec client_secret=cs_*** refresh_token eyJ*** callback https://webhooks.cloudapp.io/hooks/bb77cca9 grant_type=authorization_code"
       }
     ],
     "sample_fp_examples": [
@@ -106,31 +106,31 @@
         "log_idx": 62,
         "token": "x-api-key",
         "pred": "B-SECRET",
-        "message": "Audit snapshot written to /opt/services/oauth-broker/config.yaml actor uid=70837 x-api-key AKIAQGIZRJ0ZY1QVFIAM key_rotation_days=90 secret_scheme=aes256"
+        "message": "Audit snapshot written to /opt/services/oauth-broker/config.yaml actor uid=70837 x-api-key AKIA*** key_rotation_days=90 secret_scheme=aes256"
       },
       {
         "log_idx": 72,
         "token": "x-api-key",
         "pred": "B-SECRET",
-        "message": "Audit snapshot written to /opt/services/oauth-broker/config.yaml actor uid=76418 x-api-key AKIAYCLH7XQ3DGASMTIU key_rotation_days=90 secret_scheme=aes256"
+        "message": "Audit snapshot written to /opt/services/oauth-broker/config.yaml actor uid=76418 x-api-key AKIA*** key_rotation_days=90 secret_scheme=aes256"
       },
       {
         "log_idx": 75,
         "token": "x-api-key",
         "pred": "B-SECRET",
-        "message": "Audit snapshot written to /home/deploy/.ssh/id_ed25519 actor uid=74948 x-api-key AKIAJFLKSSVVUWYAVUNG key_rotation_days=90 secret_scheme=aes256"
+        "message": "Audit snapshot written to /home/deploy/.ssh/id_ed25519 actor uid=74948 x-api-key AKIA*** key_rotation_days=90 secret_scheme=aes256"
       },
       {
         "log_idx": 76,
         "token": "x-api-key",
         "pred": "B-SECRET",
-        "message": "Audit snapshot written to /home/deploy/.ssh/id_ed25519 actor uid=24293 x-api-key AKIAT1BPHY8X7KLRHC31 key_rotation_days=90 secret_scheme=aes256"
+        "message": "Audit snapshot written to /home/deploy/.ssh/id_ed25519 actor uid=24293 x-api-key AKIA*** key_rotation_days=90 secret_scheme=aes256"
       },
       {
         "log_idx": 86,
         "token": "x-api-key",
         "pred": "B-SECRET",
-        "message": "Audit snapshot written to /opt/services/oauth-broker/config.yaml actor uid=62463 x-api-key AKIAULZSRKDQAYN8EFYT key_rotation_days=90 secret_scheme=aes256"
+        "message": "Audit snapshot written to /opt/services/oauth-broker/config.yaml actor uid=62463 x-api-key AKIA*** key_rotation_days=90 secret_scheme=aes256"
       }
     ]
   },

@@ -6,6 +6,7 @@ and collect best_val_loss across all runs.
 
 import json
 import random
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -15,6 +16,14 @@ PROJECT_ROOT = BASE_DIR.parent
 sys.path.insert(0, str(BASE_DIR))
 
 from dt071_generate_app_logs import SEED, _gen_record
+
+
+FAKE_SECRET_RE = re.compile(r"(AKIA|cs_|sk_live_|ghp_|eyJ)[A-Za-z0-9._-]{8,}")
+
+
+def _mask(text: str) -> str:
+    """Mask synthetic secrets in the examples so they are not mistaken for real keys."""
+    return FAKE_SECRET_RE.sub(r"\1***", text)
 
 
 def audit_dt071_data_and_errors():
@@ -77,11 +86,11 @@ def audit_dt071_data_and_errors():
                 key = f"{tok} -> {pr_lb}"
                 fp_tokens[key] += 1
                 if len(fp_examples) < 5:
-                    fp_examples.append({"log_idx": idx, "token": tok, "pred": pr_lb, "message": gt["message"]})
+                    fp_examples.append({"log_idx": idx, "token": _mask(tok), "pred": pr_lb, "message": _mask(gt["message"])})
             elif gt_lb != "O" and pr_lb != gt_lb:
                 fn_by_label[f"{gt_lb} -> {pr_lb}"] += 1
                 if len(fn_examples) < 10 or gt_lb == "B-SECRET":
-                    fn_examples.append({"log_idx": idx, "token": tok, "gt": gt_lb, "pred": pr_lb, "message": gt["message"]})
+                    fn_examples.append({"log_idx": idx, "token": _mask(tok), "gt": gt_lb, "pred": pr_lb, "message": _mask(gt["message"])})
 
     # 4. Exact parameter counts for RoBERTa/CodeBERT-base (vocab=50265, hidden=768, 12 layers, max_pos=514)
     # RoBERTaModel (add_pooling_layer=False) exact parameter count:
