@@ -46,7 +46,6 @@ public final class Lab3TestSuite {
 
         System.out.println("==================================================================");
         System.out.println("   BO KIEM THU TOAN BAI - LAB 3 / LAB 12 (MA HOA KHOA CONG KHAI)");
-        System.out.println("   Sinh vien: Dang Duong Nguyen | MSSV: 1150080150 | Lop: CNPM2");
         System.out.println("==================================================================");
 
         testCryptoSupport();
